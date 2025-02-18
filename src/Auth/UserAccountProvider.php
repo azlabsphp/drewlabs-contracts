@@ -43,12 +43,12 @@ interface UserAccountProvider
      *
      * @return mixed
      */
-    public function createUser(UserAccountInterface $account, \Closure $callback = null);
+    public function createUser(UserAccountInterface $account, ?\Closure $callback = null);
 
     /**
      * Update user for a given user account.
      *
      * @return mixed
      */
-    public function updateUser(UserAccountInterface $account, \Closure $callback = null);
+    public function updateUser(UserAccountInterface $account, ?\Closure $callback = null);
 }

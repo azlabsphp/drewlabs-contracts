@@ -18,20 +18,18 @@ use ArrayAccess;
 interface ViewModel extends BaseValidatable, ArrayAccess
 {
     /**
-     * Merge the object inputs with some new values provided.
+     * merge the object inputs with some new values provided.
      *
      * @return self
      */
     public function merge(array $values = []);
 
     /**
-     * Get a key from the user provided attributes.
-     *
-     * @param string $key
+     * get a key from the user provided attributes.
      *
      * @return array|mixed|null
      */
-    public function get(string $key = null);
+    public function get(?string $key = null);
 
     /**
      * Checks if the view model has a given key.
@@ -50,7 +48,7 @@ interface ViewModel extends BaseValidatable, ArrayAccess
     public function all($keys = null);
 
     /**
-     * Returns the array/dictionary representation of the current view model.
+     * returns the array/dictionary representation of the current view model.
      *
      * @return array
      */

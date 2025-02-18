@@ -15,27 +15,13 @@ namespace Drewlabs\Contracts\Support\Actions;
 
 /**
  * @psalm-template T
+ *
  * @template T
  */
 interface ActionResult
 {
     /**
-     * Retuns the value holds in the action result.
-     *
-     * @return T
-     * @psalm-return T
-     */
-    public function value();
-
-    /**
-     * Checks if action result value is defined (a.k.a internal value is not null)
-     * 
-     * @return bool 
-     */
-    public function hasValue(): bool;
-
-    /**
-     * PHP magic method indirecting calls on the action result to it wrapped instance.
+     * php magic method indirecting calls on the action result to it wrapped instance.
      *
      * @param mixed $name
      * @param mixed $arguments
@@ -46,4 +32,18 @@ interface ActionResult
      * @return mixed
      */
     public function __call($name, $arguments);
+
+    /**
+     * returns the value holds in the action result.
+     *
+     * @return T
+     *
+     * @psalm-return T
+     */
+    public function value();
+
+    /**
+     * checks if action result value is defined (a.k.a internal value is not null).
+     */
+    public function hasValue(): bool;
 }

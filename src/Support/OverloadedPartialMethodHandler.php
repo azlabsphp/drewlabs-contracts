@@ -15,20 +15,20 @@ namespace Drewlabs\Contracts\Support;
 
 /**
  * @deprecated
- * 
- * Defines a type that reference methods with optional parameters.
+ *
+ * Defines a type that reference methods with optional parameters
  */
 interface OverloadedPartialMethodHandler extends OverloadedMethodHandler
 {
     /**
-     * Return the list of optional arguments declared by the callable.
+     * returns the list of optional arguments declared by the callable.
      *
      * @return string[]|FuncArgument[]|NamedFuncArgument[]
      */
     public function getOptionalArguments();
 
     /**
-     * Return the list of required arguments declared by the callable.
+     * returns the list of required arguments declared by the callable.
      *
      * @return string[]|FuncArgument[]|NamedFuncArgument[]
      */

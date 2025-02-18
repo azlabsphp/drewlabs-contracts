@@ -19,9 +19,7 @@ interface ActionHandler
      * Handle a specific action and return a result. The callback is provided for handling
      * action after the action is performed.
      *
-     * @param \Closure $callback
-     *
      * @return ActionResult
      */
-    public function handle(Action $action, \Closure $callback = null);
+    public function handle(Action $action, ?\Closure $callback = null);
 }

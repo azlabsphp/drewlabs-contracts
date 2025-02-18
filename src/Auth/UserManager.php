@@ -16,30 +16,28 @@ namespace Drewlabs\Contracts\Auth;
 interface UserManager
 {
     /**
-     * Remove user from database by user id.
+     * remove user from database by user id.
      *
      * @return void
      */
     public function deleteById(string $id);
 
     /**
-     * Update user in database by id.
+     * update user in database by id.
      *
      * @return UserInterface
      */
     public function updateById(string $id, array $values);
 
     /**
-     *  Provide functionnality for creating a user.
-     *
-     * @param \Closure $callback
+     *  provides functionnality for creating a user.
      *
      * @return UserInterface
      */
-    public function create(array $values, array $params = [], \Closure $callback = null);
+    public function create(array $values, array $params = [], ?\Closure $callback = null);
 
     /**
-     * Helper method for finding Application user by a remember token.
+     * helper method for finding Application user by a remember token.
      *
      * @param mixed  $id
      * @param string $token
