@@ -18,22 +18,23 @@ interface AbstractValidator
     /**
      * Validate values based on the provided rules or view model.
      *
-     * @throws Drewlabs\Core\Validator\Exceptions\ValidationException
+     * @throws \Exception
+     * 
+     * @param mixed ...$args
      *
-     * @return self
+     * @return static
      */
     public function validate(...$args);
 
     /**
-     * Return a boolean value that indicate whether
-     * validation was successful or fails.
+     * returns a boolean value that indicate whether validation was successful or fails.
      *
      * @return bool
      */
     public function fails();
 
     /**
-     * Return the list of errors that occurs during validation.
+     * returns the list of errors that occurs during validation.
      *
      * @return mixed
      */

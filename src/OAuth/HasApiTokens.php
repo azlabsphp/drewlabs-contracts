@@ -41,7 +41,7 @@ interface HasApiTokens
      *
      * @param HasAbilities $accessToken
      *
-     * @return self
+     * @return static
      */
     public function withAccessToken($accessToken);
 }

@@ -18,26 +18,32 @@ interface CollectionInterface extends \IteratorAggregate, Enumerable
     /**
      * Add an item to the collection based on key or value.
      *
-     * @return self
+     * @param mixed ...$args
+     * 
+     * @return static
      */
     public function add(...$args);
 
     /**
      * Copy all values from the source collection to the destination.
      *
-     * @return self
+     * @return static
      */
     public function addAll(self $values);
 
     /**
      * Get an item from the collection.
      *
+     * @param mixed ...$args
+     * 
      * @return mixed
      */
     public function get(...$args);
 
     /**
      * Remove an item from the collection instance.
+     * 
+     * @param mixed ...$args
      */
     public function remove(...$args): bool;
 
@@ -54,6 +60,8 @@ interface CollectionInterface extends \IteratorAggregate, Enumerable
 
     /**
      * Checks if the collection contains a specified key or value.
+     * 
+     * @param mixed ...$args
      */
     public function contains(...$args): bool;
 
@@ -90,7 +98,7 @@ interface CollectionInterface extends \IteratorAggregate, Enumerable
      *
      * @param array|\ArrayAccess|mixed $keys
      *
-     * @return self
+     * @return static
      */
     public function combine($keys);
 

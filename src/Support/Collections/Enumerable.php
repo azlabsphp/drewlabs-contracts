@@ -20,14 +20,14 @@ interface Enumerable
      *
      * @param \Closure|callable $callback
      *
-     * @return self
+     * @return static
      */
     public function map($callback, bool $preserve_key = true);
 
     /**
-     * @param Closure $callback
+     * @param \Closure $callback
      *
-     * @throws RuntimeException
+     * @throws \RuntimeException
      * @throws \InvalidArgumentException
      *
      * @return void
@@ -35,14 +35,14 @@ interface Enumerable
     public function each(\Closure $callback);
 
     /**
-     * @param Closure $callback
+     * @param \Closure $callback
      *
-     * @return self
+     * @return static
      */
     public function filter(\Closure $callback, bool $preserve_key = true);
 
     /**
-     * @param Closure    $callback
+     * @param \Closure    $callback
      * @param mixed|null $initial
      *
      * @return mixed
@@ -56,7 +56,7 @@ interface Enumerable
      * @param mixed $operator
      * @param mixed $value
      *
-     * @throws NotFoundException
+     * @throws \RuntimeException
      *
      * @return mixed
      */
