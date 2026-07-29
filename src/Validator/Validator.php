@@ -16,8 +16,8 @@ namespace Drewlabs\Contracts\Validator;
 /**
  * @method self validate(array $values, array $rules, ?array $messages = [], ?\Closure $callback = null)
  * @method self validate(string $blueprint, array $values, ?\Closure $callback = null)
- * @method self validate(\Drewlabs\Contracts\Validator\CoreValidatable $instance, array $values, ?\Closure $callback = null)
- * @method self validate(\Drewlabs\Contracts\Validator\ViewModel $view, ?\Closure $callback = null)
+ * @method self validate(BaseValidatable $instance, array $values, ?\Closure $callback = null)
+ * @method self validate(ViewModel $view, ?\Closure $callback = null)
  */
 interface Validator extends AbstractValidator
 {

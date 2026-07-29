@@ -16,7 +16,7 @@ namespace Drewlabs\Contracts\Support\Actions;
 interface Action
 {
     /**
-     * Returns the action type as string.
+     * returns the action type as string.
      *
      * @return string
      */

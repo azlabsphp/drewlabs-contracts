@@ -20,7 +20,7 @@ interface ExceptionalValidator
      *
      * @param callable $callback
      *
-     * @return CoreValidator|Validator|self
+     * @return Validator|static
      */
     public function after($callback);
 }

@@ -17,5 +17,5 @@
 
 ## Version 0.4.x
 
-- Remove Deprecated support interfaces []
-- Remove deprecated IHasher interface []
+- Remove Deprecated support interfaces [x]
+- Remove deprecated IHasher interface [x]

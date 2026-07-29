@@ -27,7 +27,7 @@ interface NotificationChannelsAware
      *
      * @param string $sub
      *
-     * @return self
+     * @return static
      */
     public function addTextMessageChannel($sub, bool $is_verified = false, bool $default = false);
 
@@ -36,7 +36,7 @@ interface NotificationChannelsAware
      *
      * @param string $sub
      *
-     * @return self
+     * @return static
      */
     public function addMailChannel($sub, bool $is_verified = false, bool $default = false);
 
@@ -45,7 +45,7 @@ interface NotificationChannelsAware
      *
      * @param string $sub
      *
-     * @return self
+     * @return static
      */
     public function addChannel($sub, string $channel, bool $is_verified = false, bool $default = false);
 }

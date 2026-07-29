@@ -37,8 +37,6 @@ interface ActionResult
      * returns the value holds in the action result.
      *
      * @return T
-     *
-     * @psalm-return T
      */
     public function value();
 

@@ -16,8 +16,7 @@ namespace Drewlabs\Contracts\Support\Actions;
 interface ActionHandler
 {
     /**
-     * Handle a specific action and return a result. The callback is provided for handling
-     * action after the action is performed.
+     * handle a specific action and return a result. The callback is provided for handling action after the action is performed.
      *
      * @return ActionResult
      */

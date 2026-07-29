@@ -20,7 +20,7 @@ interface ViewModel extends BaseValidatable, ArrayAccess
     /**
      * merge the object inputs with some new values provided.
      *
-     * @return self
+     * @return static
      */
     public function merge(array $values = []);
 
